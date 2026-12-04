@@ -2,7 +2,8 @@ class Solution {
 public:
     long long minCost(vector<int>& nums) {
 
-        long long res=LONG_LONG_MAX;
+        long long res=LONG_MAX;
+        
         int n=nums.size();
        vector<long long int>pref(n,0);
        for(int i=1;i<n-1;i++){
