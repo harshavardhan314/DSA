@@ -1,9 +1,6 @@
 
 int find_val(string &s, char ch1, char ch2) {
     int n = s.size();
-
-    
-
     vector<int>total_freq(26,0),curr_freq(26,0);
     for(int i=0;i<n;i++){
         if(s[i]>=ch1 && s[i]<=ch2)
